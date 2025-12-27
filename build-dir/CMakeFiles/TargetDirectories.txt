@@ -1,0 +1,2 @@
+/mnt/e/compression/build-dir/CMakeFiles/edit_cache.dir
+/mnt/e/compression/build-dir/CMakeFiles/rebuild_cache.dir
